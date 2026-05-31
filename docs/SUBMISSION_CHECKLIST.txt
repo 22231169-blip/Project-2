@@ -1,0 +1,8 @@
+SUBMISSION CHECKLIST
+
+[ ] Flutter project ZIP
+[ ] Backend API source code
+[ ] SQL database file
+[ ] Public API URL if hosted online
+[ ] Demo video
+[ ] Do not include the video inside the ZIP

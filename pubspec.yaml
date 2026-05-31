@@ -1,0 +1,20 @@
+name: uniserve_app
+
+description: Smart University Student Services Flutter App with PHP REST API and MySQL database.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  encrypted_shared_preferences: ^3.0.1
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

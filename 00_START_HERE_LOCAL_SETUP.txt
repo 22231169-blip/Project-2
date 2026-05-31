@@ -1,0 +1,39 @@
+UNISERVE LOCAL SETUP - XAMPP + FLUTTER
+
+1) Put this folder here:
+   C:\xampp\htdocs\UniServe_Flutter_Project
+
+2) Start XAMPP as Administrator:
+   - Apache ON
+   - MySQL ON
+
+3) Open phpMyAdmin on your laptop:
+   http://localhost/phpmyadmin
+
+4) Import this file:
+   C:\xampp\htdocs\UniServe_Flutter_Project\sql\uniserve_db.sql
+
+5) Test API from laptop browser:
+   http://localhost/UniServe_Flutter_Project/api/get_requests.php?user_id=1&role=admin
+
+6) Open project in VS Code:
+   C:\xampp\htdocs\UniServe_Flutter_Project
+
+7) If android folder is not complete, run:
+   flutter create --platforms=android .
+   flutter pub get
+
+8) Start Android Emulator.
+
+9) Run:
+   flutter run --enable-software-rendering
+
+IMPORTANT:
+- Laptop browser uses localhost.
+- Android Emulator uses 10.0.2.2.
+- Flutter API link is already set to:
+  http://10.0.2.2/UniServe_Flutter_Project/api
+
+TEST ACCOUNTS:
+student@test.com / 123456
+admin@test.com / 123456
